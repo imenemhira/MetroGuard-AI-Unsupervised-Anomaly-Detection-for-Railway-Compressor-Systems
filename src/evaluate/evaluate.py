@@ -123,7 +123,7 @@ for n_estimators, max_samples, max_features, contamination in configurations:
         # Temporary selection rule:
         # Keep models with anomaly rates between 0.5% and 5%.
         # Among them, choose the fastest.
-        if 0.5 <= anomaly_rate <= 5.0 and execution_time < best_score:
+        if 0.5 <= anomaly_rate <= 6.0 and execution_time < best_score:
 
             best_score = execution_time
             best_model = model

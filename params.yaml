@@ -2,8 +2,7 @@
 random_state: 42
 
 isolation_forest:
-  n_estimators: 100
-  contamination: 0.05
-  max_samples: auto
-  max_features: 1.0
-  bootstrap: false
+  n_estimators: [100, 200, 300]
+  max_samples: ["auto", 256, 512]
+  max_features: [0.8, 1.0]
+  contamination: [0.05]
