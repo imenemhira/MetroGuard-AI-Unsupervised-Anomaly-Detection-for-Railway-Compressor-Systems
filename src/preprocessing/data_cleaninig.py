@@ -3,6 +3,7 @@ import pandas as pd
 from pathlib import Path
 import logging
 import numpy as np
+logging.basicConfig(format='$(asctime)s-%(levelname)s-%(message)s')
 logger=logging.getLogger(__name__)
 input_path=Path('data/raw/metro.csv')
 output_path=Path('data/processed/metro_cleaned_data.csv')
