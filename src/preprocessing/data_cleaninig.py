@@ -4,8 +4,8 @@ from pathlib import Path
 import logging
 import numpy as np
 logger=logging.getLogger(__name__)
-input_path='../data/raw/metro.csv'
-output_path='../data/processed/metro_cleaned_data.csv'
+input_path=Path('data/raw/metro.csv')
+output_path=Path('data/processed/metro_cleaned_data.csv')
 data=get_data(input_path)
 def clean_data(data:pd.DataFrame)-> pd.DataFrame :
     logger.info('start cleaning')
@@ -23,4 +23,6 @@ def clean_data(data:pd.DataFrame)-> pd.DataFrame :
     logger.info(f"Cleaned data saved to {output_path}")
 
     return data
+if __name__ == "__main__":
+    cleaned_data = clean_data(data)
     
