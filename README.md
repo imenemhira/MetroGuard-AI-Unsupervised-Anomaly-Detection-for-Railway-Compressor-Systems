@@ -55,31 +55,6 @@ Examples include:
 
 These features provide additional information about compressor operating conditions.
 
-## 🏗️ Project Architecture
-
-```text
-MetroGuard-AI/
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── notebooks/
-│
-├── src/
-│   ├── data/
-│   ├── preprocessing/
-│   ├── features/
-│   ├── models/
-│   └── api/
-│
-├── models/
-│
-├── streamlit_app.py
-├── requirements.txt
-├── params.yaml
-└── README.md
-```
 
 ## 🚀 Technologies
 
